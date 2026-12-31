@@ -1,0 +1,13 @@
+interface:
+  display_name: 知识科普与实操视频智能剪辑
+  short_description: 智能调度真人、动态知识画面和操作录屏，生成字幕、章节进度并完成隐私脱敏
+  default_prompt: 使用 $edit-tutorial-video 将我的口播、录屏和参考资料剪辑为专业的知识科普或实操教学视频。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
